@@ -1,0 +1,384 @@
+---
+import Layout from '~/layouts/PageLayout.astro';
+
+import Hero from '~/components/widgets/Hero.astro';
+import Brands from '~/components/widgets/Brands.astro';
+import Note from '~/components/widgets/Note.astro';
+import Features from '~/components/widgets/Features.astro';
+import Features2 from '~/components/widgets/Features2.astro';
+import Steps from '~/components/widgets/Steps.astro';
+import Content from '~/components/widgets/Content.astro';
+import BlogLatestPosts from '~/components/widgets/BlogLatestPosts.astro';
+import FAQs from '~/components/widgets/FAQs.astro';
+import Stats from '~/components/widgets/Stats.astro';
+import CallToAction from '~/components/widgets/CallToAction.astro';
+import Testimonials from '~/components/widgets/Testimonials.astro';
+
+const metadata = {
+  title: 'Solusi Antrian RS Terintegrasi BPJS & Mobile JKN - AlatAntrian.com',
+  ignoreTitleTemplate: true,
+};
+---
+
+<Layout metadata={metadata}>
+  <!-- Hero Widget ******************* -->
+
+  <Hero
+    actions={[
+      {
+        variant: 'primary',
+        text: 'Konsultasi Gratis',
+        href: 'https://wa.me/6282150065758?text=Halo%2C%20saya%20mengunjungi%20website%20alatantrian-kesehatan%20dan%20ingin%20konsultasi.',
+        target: '_blank',
+        icon: 'tabler:brand-whatsapp',
+      },
+      { text: 'Kunjungi Web Utama', href: 'https://alatantrian.com' },
+    ]}
+    image={{ src: '~/assets/images/hero-image.png', alt: 'AstroWind Hero Image' }}
+  >
+    <Fragment slot="title">
+      Solusi <span class="hidden xl:inline">Antrian Modern untuk Retail & Service</span>
+      <span class="text-accent dark:text-white"> Retail & Service </span> yang Lebih Cepat, Tertib, dan Profesional
+    </Fragment>
+
+    <Fragment slot="subtitle">
+       Tingkatkan kepuasan pelanggan dengan 
+ <span
+        class="font-semibold">sistem antrian digital yang terintegrasi,</span
+      > mudah digunakan, dan siap untuk segala jenis layanan retail, minimarket, gerai service, bengkel, counter operator, dan lainnya.
+    </Fragment>
+  </Hero>
+
+  <!-- Brands Widget ******************* -->
+  <Brands
+    title="Dipercaya oleh Instansi bisnis retail & gerai layanan Terkemuka"
+    subtitle="Bergabunglah dengan puluhan Layanan yang telah memodernisasi pelayanannya"
+    icons={[]}
+    images={[
+      {
+        src: 'https://upload.wikimedia.org/wikipedia/commons/0/01/J%26T_Express_logo.svg',
+        alt: 'J&T Express',
+      },
+      {
+        src: 'https://upload.wikimedia.org/wikipedia/commons/0/0a/Alfamart_Belanja_puas%2C_harga_pas.svg',
+        alt: 'Alfamart',
+      },
+      {
+        src: 'https://upload.wikimedia.org/wikipedia/commons/4/44/Indomaret.svg',
+        alt: 'Indomaret',
+      },
+      {
+        src: 'https://upload.wikimedia.org/wikipedia/commons/8/8a/Bundes-klinik-atlas_Logo.svg',
+      },
+      {
+        src: 'https://upload.wikimedia.org/wikipedia/commons/9/92/New_Logo_JNE.png',
+      },
+      {
+        src: 'https://upload.wikimedia.org/wikipedia/commons/3/32/Telkomsel_2013.svg',
+      },
+      {
+        src: 'https://upload.wikimedia.org/wikipedia/commons/3/36/Logo_Puskesmas_Susunan_baru.jpg',
+      },
+      {
+        src: 'https://upload.wikimedia.org/wikipedia/commons/6/61/Nakornthon_Hospital_Logo.svg',
+      },
+      {
+        src: 'https://upload.wikimedia.org/wikipedia/commons/7/77/Cooper_University_Hospital_logo.svg',
+      },
+      {
+        src: 'https://upload.wikimedia.org/wikipedia/commons/0/05/Logo_University_Hospital_Dresden_2024-06-01.svg',
+      },
+      // Tambahkan logo lain di sini nanti
+    ]}
+  />
+  <!-- Note Widget ******************* -->
+
+  <Note title="Filosofi:" description="Simplicity, Best Practices and High Performance" />
+
+  <!-- Features Widget *************** -->
+
+  <Features
+    id="fitur"
+    tagline="Keunggulan Utama"
+    title="Mengapa antrian retail & service Perlu Beralih ke Digital?"
+    subtitle="Fitur canggih yang dirancang khusus untuk efisiensi antrian"
+    items={[
+      {
+        title: 'Hardware & Software Sangat Stabil',
+        description:
+          'Dirancang untuk penggunaan nonstop di area retail dan gerai layanan. Minim error, minim downtime.',
+        icon: 'tabler:cpu',
+      },
+      {
+        title: 'Tampilan Modern & Profesional',
+        description:
+          'Tersedia desain layar antrian, running text, dan display TV yang bisa dikustom sesuai brand toko Anda.',
+        icon: 'tabler:device-mobile',
+      },
+      {
+        title: 'Mudah Dipasang & Digunakan',
+        description:
+          'Cocok untuk toko kecil hingga chain store nasional. Tanpa instalasi rumit, tinggal pakai.',
+        icon: 'tabler:device-desktop-pause',
+      },
+      {
+        title: 'Hemat Waktu & Meningkatkan Kepuasan Pelanggan',
+        description:
+          'Proses layanan lebih rapi, antrean lebih tertib, dan pelanggan merasa lebih nyaman menunggu giliran.',
+        icon: 'tabler:clock',
+      },
+    ]}
+  />
+
+  <!-- Content Widget **************** -->
+
+  <Content
+    isReversed
+    tagline="Hardware Tangguh"
+    title="Hardware Elegan & Kuat"
+    items={[
+      {
+        title: 'Desain Premium',
+        description:
+          'Dibuat dengan desain yang simpel namun tetap elegan dan terlihat mewah, siap buat usaha anda lebih menarik di mata orang lain.',
+      },
+      {
+        title: 'Touchscreen Responsif',
+        description: 'Layar sentuh industrial grade yang sensitif dan tahan pemakaian intensitas tinggi (24/7).',
+      },
+      {
+        title: 'Siap dipakai tanpa instalasi rumit',
+        description: 'Sangat cocok untuk retail & service yang membutuhkan perangkat stabil untuk aktivitas harian yang intens.',
+      },
+    ]}
+    image={{
+      src: 'https://images.unsplash.com/photo-1519389950473-47ba0277781c?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80',
+      alt: 'Mesin Antrian Kiosk',
+    }}
+  >
+    <Fragment slot="content">
+      <h3 class="text-2xl font-bold tracking-tight dark:text-white sm:text-3xl mb-2">Desain Modern & Customizable</h3>
+      Hardware kami tidak hanya fungsional, tapi juga mempercantik estetika Bisnis Anda. Warna dan branding stiker
+      bisa disesuaikan dengan identitas instansi.
+    </Fragment>
+
+    <Fragment slot="bg">
+      <div class="absolute inset-0 bg-blue-50 dark:bg-transparent"></div>
+    </Fragment>
+  </Content>
+
+  <Content
+    isAfterContent
+    items={[
+      {
+        title: 'Monitoring real-time',
+        description: `Mendukung anda untuk memantau alur antrian dan pelayanan pasien secara real-time melalui dashboard yang dapat diakses dari komputer manapun.`,
+      },
+      {
+        title: 'Statistik layanan lengkap',
+        description:
+          'Data lengkap mengenai volume pasien, waktu tunggu, dan waktu pelayanan per dokter tersedia untuk evaluasi manajemen.',
+      },
+      {
+        title: 'Tampilan display modern',
+        description:
+          'Tampilan layar panggilan antrian yang modern dan mudah dibaca, dapat disesuaikan dengan kebutuhan instansi Anda.',
+      },
+    ]}
+    image={{
+      src: 'https://images.unsplash.com/photo-1600132806370-bf17e65e942f?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2194&q=80',
+      alt: 'Tampilan Software Antrian',
+    }}
+  >
+    <Fragment slot="content">
+      <h3 class="text-2xl font-bold tracking-tight dark:text-white sm:text-3xl mb-2">Software yang Memahami Alur Bisnis</h3>
+      Dirancang khusus untuk memudahkan dan mengembangkan, bukan sekadar software antrian biasa.
+    </Fragment>
+
+    <Fragment slot="bg">
+      <div class="absolute inset-0 bg-blue-50 dark:bg-transparent"></div>
+    </Fragment>
+  </Content>
+
+  <!-- Steps Widget ****************** -->
+
+  <Steps
+    title="Bagaimana Cara Implementasinya?"
+    tagline="Alur Kerjasama"
+    items={[
+      {
+        title: 'Langkah 1: Konsultasi Kebutuhan',
+        description:
+          'Anda menghubungi tim kami dan menjelaskan kebutuhan antrian untuk toko, gerai, atau service center Anda. Kami bantu rekomendasikan perangkat & paket terbaik sesuai volume pelanggan.',
+        icon: 'tabler:messages',
+      },
+      {
+        title: 'Langkah 2: Produksi, Konfigurasi & Pengiriman',
+        description:
+          'Perangkat langsung kami siapkan, dikonfigurasi penuh, lalu dikirim ke lokasi Anda. Semuanya sudah siap pakai.',
+        icon: 'tabler:brand-speedtest',
+      },
+      {
+        title: 'Langkah 3: Aktivasi Sistem & Support Berkelanjutan',
+        description:
+          'Kami pandu proses aktivasi dan penggunaan. Setelah berjalan, Anda tetap mendapatkan dukungan teknis dan garansi.',
+        icon: 'tabler:tool',
+      },
+      {
+        title: 'Siap Melayani Pelanggan!',
+        icon: 'tabler:check',
+      },
+    ]}
+    image={{
+      src: 'https://images.unsplash.com/photo-1616198814651-e71f960c3180?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=987&q=80',
+      alt: 'Teknisi sedang instalasi',
+    }}
+  />
+
+  <!-- Features2 Widget ************** -->
+
+  <Features2
+    title="Layanan Purna Jual & Support"
+    subtitle="Kami tidak hanya menjual alat, tapi menjamin kelancaran operasional pelayanan RS Anda jangka panjang."
+    tagline="Komitmen Kami"
+    items={[
+      {
+        title: 'Garansi Resmi 1 Tahun',
+        description: 'Jaminan ganti sparepart baru jika terjadi kerusakan manufaktur pada Kiosk, PC, atau Printer.',
+        icon: 'tabler:certificate',
+      },
+      {
+        title: 'Teknisi Ready Visit',
+        description:
+          'Tim teknisi kami siap datang ke lokasi (On-Site) untuk perbaikan jika kendala tidak bisa diselesaikan secara remote.',
+        icon: 'tabler:user-check',
+      },
+      {
+        title: 'Remote Support 24/7',
+        description:
+          'Bantuan teknis via WhatsApp/TeamViewer kapan saja saat terjadi kendala pada software atau jaringan.',
+        icon: 'tabler:headset',
+      },
+      {
+        title: 'Update Software Gratis',
+        description:
+          'Mendapatkan update fitur terbaru dan penyesuaian jika ada perubahan regulasi BPJS (Free Maintenance).',
+        icon: 'tabler:refresh',
+      },
+      {
+        title: 'Sparepart Ready Stock',
+        description: 'Ketersediaan suku cadang (Thermal Paper, Printer Head, Touchscreen) selalu terjamin.',
+        icon: 'tabler:package',
+      },
+      {
+        title: 'Training Petugas',
+        description: 'Pelatihan lengkap untuk admin, perawat, dan IT RS hingga mahir mengoperasikan sistem.',
+        icon: 'tabler:school',
+      },
+    ]}
+  >
+    <Fragment slot="bg">
+      <div class="absolute inset-0 bg-blue-50 dark:bg-transparent"></div>
+    </Fragment>
+  </Features2>
+
+  <!-- HighlightedPosts Widget ******* -->
+
+  <BlogLatestPosts
+    title="Wawasan & Studi Kasus"
+    information={`Temukan artikel terbaru seputar regulasi antrian BPJS, tips akreditasi RS, dan studi kasus implementasi di berbagai instansi. Edukasi adalah kunci modernisasi.`}
+  />
+
+  <!-- Testimonials Widget ******* -->
+
+  <Testimonials
+    title="Kata Mereka Tentang Kami"
+    subtitle="Dengarkan pengalaman langsung dari Owner Bisnis, dan Manajer Pelayanan yang telah menggunakan sistem kami."
+    testimonials={[
+      {
+        testimonial: `Setelah pakai sistem antrian, alur pelayanan jadi jauh lebih tertib. Staff tidak kewalahan lagi meladeni pelanggan. Dashboard monitoring-nya juga sangat membantu saya memantau kinerja loket pendaftaran secara real-time.`,
+        name: 'Ibu. Hong Eun-Chae',
+        job: 'Manager Operasional, Toko Retail Wilayah Jawa Barat',
+        image: {
+          src: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRxdqh-Ge3Z5tEaRtgf_Awcdxfd0P3Xp6fiVw&s',
+          alt: 'Dr. Budi Santoso',
+        },
+      },
+      {
+        testimonial: `Tampilan display-nya rapi dan modern. Cocok untuk chain store karena bisa disamakan dengan brand kami. Printer thermal-nya juga cepat dan awet, tidak mudah macet meski dipakai terus-menerus sepanjang hari.`,
+        name: 'Ibu. Lalisa Manobal',
+        job: 'Owner Service Center Elektronik',
+        image: {
+          src: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR4s52YbOfAzWvMxPxiTUh2LpkLF2unPDQHQwdY0f5xyleno_DD18NG2LOemqh5KYwMhfH0RUuGquwkF17IlA1o5putFdhgAPGIckXTUjE&s=10',
+          alt: 'Siti Aminah Image',
+        },
+      },
+      {
+        testimonial: `Setting awal hanya 10 menit, langsung jalan. CS sangat cepat membantu. Sistemnya mudah dipakai, petugas kami cepat paham. Pelanggan juga senang karena antrian jadi lebih teratur dan cepat dilayani.`,
+        name: 'Ibu Carmenita,',
+        job: 'Admin Gerai Layanan Bali',
+        image: {
+          src: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTyrG1j0pYuNhJissFDLfJ35ppgou9xRDrGVg&s',
+          alt: 'Rahmat Hidayat Image',
+        },
+      },
+    ]}
+  />
+
+  <!-- FAQs Widget ******************* -->
+
+  <FAQs
+    title="Pertanyaan Umum (FAQ)"
+    subtitle="Hal yang sering ditanyakan oleh Gerai Layanan & Bisnis retail sebelum bekerjasama."
+    tagline="Informasi"
+    classes={{ container: 'max-w-6xl' }}
+    items={[
+      {
+        title: 'Apakah sistem antrian ini cocok untuk toko kecil?',
+        description:
+          'Cocok sekali. Banyak pelanggan kami yang menggunakan untuk toko servis, retail kecil, hingga gerai modern market.',
+      },
+      {
+        title: 'Apakah butuh instalasi rumit?',
+        description:
+          'Tidak. Semua perangkat sudah dikonfigurasi. Tinggal colok listrik dan langsung bisa digunakan. Kami juga menyediakan panduan instalasi lengkap.',
+      },
+      {
+        title: 'Bagaimana dengan garansi?',
+        description:
+          'Kami menyediakan garansi hardware dan dukungan teknis untuk memastikan perangkat berjalan stabil.',
+      },
+    ]}
+  />
+
+  <!-- Stats Widget ****************** -->
+
+  <Stats
+    stats={[
+      { title: 'Instansi Yang Bekerjasama', amount: '250+' },
+      { title: 'Tahun Pengalaman', amount: '10 Tahun' },
+      { title: 'Peningkatan efisiensi waktu layanan', amount: '+40%' },
+    ]}
+  />
+
+  <!-- CallToAction Widget *********** -->
+
+  <CallToAction
+    actions={[
+      {
+        variant: 'primary',
+        text: 'Hubungi Kami',
+        href: 'https://wa.me/6282150065758?text=Halo%2C%20saya%20mengunjungi%20website%20alatantrian-kesehatan%20dan%20ingin%20konsultasi.', // Ganti nomor WA
+        target: '_blank',
+        icon: 'tabler:brand-whatsapp',
+      },
+    ]}
+  >
+    <Fragment slot="title"> Siap Meningkatkan Kepuasan Bisnis Anda? </Fragment>
+
+    <Fragment slot="subtitle">
+      Jangan biarkan antrian lama merusak citra Bisnis. <br class="hidden md:inline" />
+      Dapatkan proposal penawaran dan demo gratis hari ini.
+    </Fragment>
+  </CallToAction>
+</Layout>
